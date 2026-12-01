@@ -120,6 +120,8 @@ New installs default to Local AI with automatic source-language detection; exist
 
 The translator model is loaded only when a page is being translated or when you explicitly pin it to a website or browser window. When the final matching tab/window closes and no page is running, the model is unloaded. Website pins are not persisted. The **Local AI** tab does not require a URL or API key. Open `start-local-model-manager.bat` to manage models from Hugging Face, view residency, or pin the model for the manager session.
 
+On Windows, `start-backend-silent.vbs` starts the same stack without a Command Prompt or PowerShell window. To run it automatically when you sign in, place a shortcut to this file in your Windows Startup folder (`shell:startup`). Repeated launches reuse the running stack. Remove the shortcut to disable automatic startup.
+
 Original pages, translated pages, crops, and debug images are processed in memory. This fork disables all image file output and purges old extension image-cache entries. External cloud providers remain opt-in; their retention policies are outside this application’s control.
 
 See [Local AI setup and Codex qualification](docs/LOCAL_AI.md) for requirements, model management, privacy behavior and tests.
